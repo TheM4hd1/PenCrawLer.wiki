@@ -1,5 +1,6 @@
 # PenCrawLer
-An Advanced Web Crawler and DirBuster
+**An Advanced Web Crawler and DirBuster**
+ 
 PeNCrawLer is an advanced webcrawler and dirbuster  with multiple features designed for penetration testing based on Windows Os.
 
 ![](https://raw.githubusercontent.com/TheM4hd1/PenCrawLer/master/Screenshots/Crawler.jpg)
