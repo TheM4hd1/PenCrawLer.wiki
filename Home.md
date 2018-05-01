@@ -1,11 +1,11 @@
 # PenCrawLer
 **An Advanced Web Crawler and DirBuster**
  
-PeNCrawLer is an advanced webcrawler and dirbuster  with multiple features designed for penetration testing based on Windows Os.
+**PeNCrawLer is an advanced webcrawler and dirbuster  with multiple features designed for penetration testing based on Windows Os.**
 
 ![](https://raw.githubusercontent.com/TheM4hd1/PenCrawLer/master/Screenshots/Crawler.jpg)
 
-Web Crawler Features:
+### Web Crawler Features:
 * Follow Redirects
 * Rendering Javascript
 * Extract links from custom HTML-Elements
@@ -26,7 +26,7 @@ Web Crawler Features:
 
 ![](https://raw.githubusercontent.com/TheM4hd1/PenCrawLer/master/Screenshots/DirBuster.jpg)
 
-* DirBuster Features:
+### DirBuster Features:
 * Dictionary attack
 * Bruteforce attack
    * Custom bruteforce charset
@@ -41,3 +41,7 @@ Web Crawler Features:
    * Success status-code
    * Regex pattern
    * HTML source
+
+### Compiling
+
+Open the project in Visual Studio and click build
